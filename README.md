@@ -15,9 +15,9 @@ Game developer working mainly on gameplay code, with some pixel art, 3D design a
 
 ## More games
 
-- **[COLDBREW](https://github.com/ardacan58/coldbrew)** ([download](https://muhammetmustafatasdemir.itch.io/coldbrew)): atmospheric adventure made in 48 hours for Global Game Jam 2026, with BP_Group (5 people). I worked as a developer.
+- **[COLDBREW](https://github.com/ardacan58/coldbrew)** ([download](https://muhammetmustafatasdemir.itch.io/coldbrew)): atmospheric adventure made in Unreal Engine in 48 hours for Global Game Jam 2026, with BP_Group (5 people). I worked as a developer.
 - **[Chibi](https://github.com/ardacan58/chibi)** ([download](https://muhammetmustafatasdemir.itch.io/chibi)): cozy physics-based adventure made in Unreal Engine, with BP_Group (4 people). I did 3D design and music.
-- **[The Last Testament](https://github.com/ardacan58/the-last-testament)** ([download](https://muhammetmustafatasdemir.itch.io/the-last-testament)): made for Santral Jam 3 with team CTRL-G (5 people). I worked as a developer.
+- **[The Last Testament](https://github.com/ardacan58/the-last-testament)** ([download](https://muhammetmustafatasdemir.itch.io/the-last-testament)): made in Unreal Engine for Santral Jam 3 with team CTRL-G (5 people). I worked as a developer.
 
 ## Contact
 
